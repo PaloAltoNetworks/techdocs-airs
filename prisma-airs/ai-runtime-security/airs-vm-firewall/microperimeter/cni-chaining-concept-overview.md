@@ -1,0 +1,120 @@
+---
+description: CNI chaining concepts and how Prisma AIRS secures your east-west traffic using Container Network Interface (CNI) chaining.
+source_url: https://docs.paloaltonetworks.com/prisma-airs/ai-runtime-security/airs-vm-firewall/microperimeter/cni-chaining-concept-overview
+source_modified: Nov 20, 2026
+pan_tags:
+  - pan:productcategory/prisma-airs
+  - pan:informationtype/ai-runtime-security
+  - pan:book-type/panw-blue-theme
+tags:
+  - productcategory-prisma-airs
+  - informationtype-ai-runtime-security
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: false
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
+# Basics of Container Security Using Prisma AIRS Runtime Security
+
+<a href="https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/prisma-airs/prisma-airs-ai-runtime-security.pdf" class="button secondary" data-icon="file-pdf">Download PDF</a>
+
+{% columns %}
+{% column width="50%" %}
+<img src="../../../.gitbook/assets/integration-gears.svg" alt="" data-size="line"> **Where Can I Use This?**
+
+* Securing Kubernetes Clusters
+{% endcolumn %}
+
+{% column width="50%" %}
+<img src="../../../.gitbook/assets/approved-check.svg" alt="" data-size="line"> **What Do I Need?**
+
+<i class="fa-clone">:clone:</i> [Prisma AIRS Runtime Security Licenses](../../../activation-and-onboarding/prisma-airs-licenses.md)
+
+<i class="fa-clone">:clone:</i> [AI Runtime Firewall, VM-Series, and CNGFW Deployment in Public Clouds](../../airs-managed-saas-firewall/deploy-ai-instances-in-public-clouds-as-a-software.md)
+{% endcolumn %}
+{% endcolumns %}
+
+This page introduces you to the CNI chaining functionality in Prisma AIRS and explains how it uses this method to secure east-west traffic inside Kubernetes clusters. Kubernetes hides network complexities from external security tools, enabling attackers to conceal malicious traffic within pod communications and exploit vulnerabilities in the container runtime. With CNI chaining, you can integrate Prisma AIRS as an additional security inspection layer alongside your existing primary CNI plugin outside your Kubernetes cluster, without replacing your current network configuration.
+
+**Key Concepts**
+
+Before you begin, it is important to understand the following key concepts in a containerized environment:
+
+* **Cluster:** The foundation of your containerized environment where all containerized applications run.
+* **Node:** A physical or virtual machine that contains the necessary services required for pods.
+* **Pod:** The smallest deployable computing unit that you can deploy and manage in Kubernetes.
+* **Namespace:** Virtual clusters that are used to separate users and functions on a single physical cluster logically.
+* **Container Network Interface (CNI):** A plugin that configures network interfaces for containers and removes the allocated resources used for networking when a container is deleted.
+* **Prisma AIRS AI Runtime: Network Intercept:** The core security inspection layer that analyzes and enforces policy rules on redirected container traffic.
+* **Helm chart:** A package manager for Kubernetes used for deploying and configuring Prisma AIRS components within the cluster.
+* **DaemonSet:** Ensures that some or all nodes run a copy of a particular pod, and as nodes are added, a copy of the DaemonSet pod is added to each new node.
+* **Kubernetes Service:** An abstraction that exposes an application running on a set of pods as a network service.
+
+**CNI Chaining: How Prisma AIRS Protects Containers**
+
+To effectively inspect containerized applications, Prisma AIRS AI Runtime: Network intercept uses CNI chaining to create secure tunnels between your applications and Prisma AIRS AI Runtime: Network intercept. The CNI chaining redirects container traffic out of your Kubernetes cluster to Prisma AIRS AI Runtime: Network intercept, which is deployed outside the cluster. This provides complete visibility and control that internal-only solutions can’t achieve and enables comprehensive east-west traffic analysis that traditional security approaches often miss.
+
+The architecture diagram in figure 1 illustrates how Prisma AIRS achieves application-specific visibility and control of container traffic in all directions, including both inbound and outbound, as well as east-west traffic within the Kubernetes cluster. Prisma AIRS AI Runtime: Network intercept delivers comprehensive security through native Kubernetes integration by acting as an additional CNI plugin alongside your existing primary CNI plugin, such as Calico or Flannel. This CNI chaining is used to bypass network address translation (NAT) limitations, providing direct access to the Kubernetes network for enhanced visibility. When containers communicate, traffic flows through both plugins before reaching its destination:
+
+* First, through your primary CNI for basic networking functions, like IP assignment and routing.
+* Then, through Prisma AIRS AI Runtime: Network security for deep inspection.
+
+<figure><img src="../../../.gitbook/assets/prisma-airs-cni-chaining.png" alt=""></figure>
+
+CNI chaining establishes tunnels to redirect traffic from your pod applications to Prisma AIRS AI Runtime: Network intercept, enabling thorough traffic inspection.
+
+**Management Options**
+
+Choose the management approach that best suits your environment:
+
+* **Panorama Management**: Use the [Kubernetes Plugin on Panorama](../panorama-config-protect-vms-k8s-post-deployment/README.md) for centralized policy management across multiple clusters.
+* **Strata Cloud Manager**: Deploy [tag collector integration](../use-case-harvesting-ip-tags-k8s-clusters.md) for dynamic workload discovery and automated IP tag harvesting.
+
+## Container Security Requirements
+
+You need the following to deploy container security with Prisma AIRS:
+
+* [Panorama Plugin for Kubernetes](../../../../plugins/vm-series-and-panorama-plugins-release-notes/panorama-plugin-for-kubernetes/README.md).
+* YAML files that include the required fields and object specifications for deploying the resources in your Kubernetes clusters, published on [GitHub](https://github.com/PaloAltoNetworks/prisma-airs-helm/tree/main/cn-series-airs-helm).
+* Multus CNI.
+
+**Supported Environments**
+
+* **Kubernetes Versions**: 1.30 and above with CNI specification 0.4.0+.
+* **Compatible CNI Plugins**
+
+|  | Calico | GCP Dataplane V2 | Cilium | AWS VPC | Azure Default | Azure Overlay CNI | OVN |
+| - | - | - | - | - | - | - | - |
+| AWS | Yes | — | Yes | Yes | — | — | — |
+| Azure | Yes | — | Yes | — | Yes | Yes | — |
+| GCP | Yes | Yes | Yes | — | — | — | — |
+| RedHat OpenShift | — | — | — | — | — | — | Yes |
+| Rancher/RKE2 | Yes | — | Yes | — | — | — | — |
+| Self-Managed K8s Clusters | Yes | — | Yes | — | — | — | — |
+
+* **Container Runtimes**: Docker, containerd, and CRI-O.
+* **Cloud Platforms**: AWS EKS, Azure AKS, Google GKE, Rancher, and Red Hat OpenShift 4.18- 4.21.
+
+## Additional Resources
+
+Additional resources on container security with Prisma AIRS AI Runtime Security network intercept:
+
+* [Protect Container Networks Inside and Out](https://www.paloaltonetworks.com/prisma/container-network-security-with-prisma-airs) (webpage)
+* [Container Runtime Security with Prisma AIRS](https://www.paloaltonetworks.com/resources/datasheets/container-runtime-security-with-prisma-airs) (datasheet)

@@ -1,0 +1,2304 @@
+# GitBook's tag library, written by gbmigrate (aem_techdocs): the taxonomy of the site's Product,
+# Feature Category, Information Type, Feature and OS Version fields; a slug is the tag's id there
+# (`pan:productcategory/prisma-access` -> `productcategory-prisma-access`)
+- tag: productcategory
+  label: Product
+  kind: category
+- tag: productcategory-virtualization
+  label: VM-Series
+  parent: productcategory
+- tag: productcategory-virtualization-core
+  label: Core
+  parent: productcategory-virtualization
+- tag: productcategory-virtualization-vm-series-plugin
+  label: VM-Series Plugin
+  parent: productcategory-virtualization
+- tag: productcategory-virtualization-vmware-vcenter-plugin
+  label: VMware vCenter Plugin
+  parent: productcategory-virtualization
+- tag: productcategory-virtualization-gcp
+  label: GCP
+  parent: productcategory-virtualization
+- tag: productcategory-virtualization-panorama-plugin-for-aws
+  label: Panorama Plugin for AWS
+  parent: productcategory-virtualization
+- tag: productcategory-virtualization-panorama-plugin-for-azure
+  label: Panorama Plugin for Azure
+  parent: productcategory-virtualization
+- tag: productcategory-virtualization-nutanix-plugin
+  label: Nutanix Plugin
+  parent: productcategory-virtualization
+- tag: productcategory-virtualization-vmware-nsx-plugin
+  label: VMware NSX Plugin
+  parent: productcategory-virtualization
+- tag: productcategory-virtualization-cisco-aci-plugin
+  label: Cisco ACI Plugin
+  parent: productcategory-virtualization
+- tag: productcategory-common-services
+  label: Common Services
+  parent: productcategory
+- tag: productcategory-saas-security
+  label: SaaS Security
+  parent: productcategory
+- tag: productcategory-saas-security-behavior-threats
+  label: Behavior Threats
+  parent: productcategory-saas-security
+- tag: productcategory-saas-security-core
+  label: Core
+  parent: productcategory-saas-security
+- tag: productcategory-saas-security-saas-security-api
+  label: SaaS Security API
+  parent: productcategory-saas-security
+- tag: productcategory-saas-security-saas-security-posture-management
+  label: SaaS Security Posture Management
+  parent: productcategory-saas-security
+- tag: productcategory-saas-security-saas-security-inline
+  label: SaaS Security Inline
+  parent: productcategory-saas-security
+- tag: productcategory-autonomous-dem
+  label: Autonomous DEM
+  parent: productcategory
+- tag: productcategory-autonomous-dem-core
+  label: Core
+  parent: productcategory-autonomous-dem
+- tag: productcategory-autonomous-dem-pan-os-plugin-for-adem
+  label: PAN-OS Plugin for ADEM
+  parent: productcategory-autonomous-dem
+- tag: productcategory-autonomous-dem-access-experience-agent
+  label: Access Experience Agent
+  parent: productcategory-autonomous-dem
+- tag: productcategory-autonomous-dem-ai-powered-adem
+  label: AI-Powered ADEM
+  parent: productcategory-autonomous-dem
+- tag: productcategory-prisma-access-agent
+  label: Prisma Access Agent
+  parent: productcategory
+- tag: productcategory-strata-cloud-manager
+  label: Strata Cloud Manager
+  parent: productcategory
+- tag: productcategory-strata-cloud-manager-copilot
+  label: Strata Copilot
+  parent: productcategory-strata-cloud-manager
+- tag: productcategory-strata-cloud-manager-network-visibility
+  label: Network Visibility
+  parent: productcategory-strata-cloud-manager
+- tag: productcategory-strata-cloud-manager-aiops
+  label: AIOPs
+  parent: productcategory-strata-cloud-manager
+- tag: productcategory-strata-cloud-manager-management
+  label: Management
+  parent: productcategory-strata-cloud-manager
+- tag: productcategory-remote-browser-isolation
+  label: Remote Browser Isolation
+  parent: productcategory
+- tag: productcategory-iot-security
+  label: IoT Security
+  parent: productcategory
+- tag: productcategory-ngfw
+  label: Next-Generation Firewall
+  parent: productcategory
+- tag: productcategory-prisma-access
+  label: Prisma Access
+  parent: productcategory
+- tag: productcategory-prisma-access-cloud-services-plugin
+  label: Cloud Services Plugin
+  parent: productcategory-prisma-access
+- tag: productcategory-prisma-access-core
+  label: Core
+  parent: productcategory-prisma-access
+- tag: productcategory-cloud-ngfw-for-aws
+  label: Cloud NGFW for AWS
+  parent: productcategory
+- tag: productcategory-cloud-ngfw-for-aws-panorama-plugin-for-aws
+  label: Panorama Plugin for AWS
+  parent: productcategory-cloud-ngfw-for-aws
+- tag: productcategory-cloud-ngfw-for-aws-core
+  label: Core
+  parent: productcategory-cloud-ngfw-for-aws
+- tag: productcategory-cdss
+  label: Cloud-Delivered Security Services
+  parent: productcategory
+- tag: productcategory-prisma-sd-wan
+  label: Prisma SD-WAN
+  parent: productcategory
+- tag: productcategory-prisma-sd-wan-cloudblades
+  label: Cloudblades
+  parent: productcategory-prisma-sd-wan
+- tag: productcategory-prisma-sd-wan-on-premises-controller
+  label: On-Premises Controller
+  parent: productcategory-prisma-sd-wan
+- tag: productcategory-prisma-sd-wan-core
+  label: Core
+  parent: productcategory-prisma-sd-wan
+- tag: productcategory-prisma-sd-wan-ion-device
+  label: ION Device
+  parent: productcategory-prisma-sd-wan
+- tag: productcategory-prisma-sd-wan-cloudblade
+  label: CloudBlade
+  parent: productcategory-prisma-sd-wan
+- tag: productcategory-prisma-sd-wan-azure-vwan-cloudblade-integration
+  label: Azure vWAN CloudBlade Integration
+  parent: productcategory-prisma-sd-wan
+- tag: productcategory-cns
+  label: Cloud-Native Security
+  parent: productcategory
+- tag: productcategory-security-automation
+  label: Security Operations
+  parent: productcategory
+- tag: productcategory-panos
+  label: PAN-OS
+  parent: productcategory
+- tag: productcategory-panos-panorama-software-firewall-license-plugin
+  label: Panorama Software Firewall License Plugin
+  parent: productcategory-panos
+- tag: productcategory-panos-pan-os-openconfig-plugin
+  label: PAN-OS OpenConfig Plugin
+  parent: productcategory-panos
+- tag: productcategory-panos-ips-signature-converter-plugin
+  label: IPS Signature Converter Plugin
+  parent: productcategory-panos
+- tag: productcategory-panos-panorama-plugin-for-zero-touch-provisioning
+  label: Panorama Plugin for Zero Touch Provisioning
+  parent: productcategory-panos
+- tag: productcategory-panos-core
+  label: Core
+  parent: productcategory-panos
+- tag: productcategory-panos-panorama-plugin-for-clustering
+  label: Panorama Plugin for Clustering
+  parent: productcategory-panos
+- tag: productcategory-panos-panorama-cloud-connector-plugin
+  label: Panorama Cloud Connector Plugin (Plugin for AIOps)
+  parent: productcategory-panos
+- tag: productcategory-panos-sd-wan-for-ngfw-plugin
+  label: SD-WAN for NGFW Plugin
+  parent: productcategory-panos
+- tag: productcategory-panos-cisco-trustsec-plugin
+  label: Cisco TrustSec Plugin
+  parent: productcategory-panos
+- tag: productcategory-enterprise-dlp
+  label: Enterprise DLP
+  parent: productcategory
+- tag: productcategory-enterprise-dlp-endpoint-dlp
+  label: Endpoint DLP
+  parent: productcategory-enterprise-dlp
+- tag: productcategory-enterprise-dlp-core
+  label: Core
+  parent: productcategory-enterprise-dlp
+- tag: productcategory-enterprise-dlp-enterprise-dlp-cloud-service
+  label: Enterprise DLP Cloud Service
+  parent: productcategory-enterprise-dlp
+- tag: productcategory-enterprise-dlp-endpoint-dlp-plugin
+  label: Endpoint DLP Plugin
+  parent: productcategory-enterprise-dlp
+- tag: productcategory-cloud-identity-engine
+  label: Cloud Identity Engine
+  parent: productcategory
+- tag: productcategory-cn-series
+  label: CN-Series
+  parent: productcategory
+- tag: productcategory-cn-series-core
+  label: Core
+  parent: productcategory-cn-series
+- tag: productcategory-cn-series-panorama-plugin-for-clustering
+  label: Panorama Plugin for Clustering
+  parent: productcategory-cn-series
+- tag: productcategory-cn-series-panorama-plugin-for-kubernetes
+  label: Panorama Plugin for Kubernetes
+  parent: productcategory-cn-series
+- tag: productcategory-globalprotect
+  label: GlobalProtect
+  parent: productcategory
+- tag: productcategory-globalprotect-core
+  label: Core
+  parent: productcategory-globalprotect
+- tag: productcategory-globalprotect-globalprotect-app
+  label: GlobalProtect App
+  parent: productcategory-globalprotect
+- tag: productcategory-globalprotect-management
+  label: Management
+  parent: productcategory-globalprotect
+- tag: productcategory-hub
+  label: Hub
+  parent: productcategory
+- tag: productcategory-ai-access-security
+  label: AI Access Security
+  parent: productcategory
+- tag: productcategory-panorama
+  label: Panorama
+  parent: productcategory
+- tag: productcategory-panorama-panorama-software-firewall-license-plugin
+  label: Panorama Software Firewall License Plugin
+  parent: productcategory-panorama
+- tag: productcategory-panorama-panorama-cloudconnector-plugin
+  label: Panorama CloudConnector Plugin
+  parent: productcategory-panorama
+- tag: productcategory-panorama-pan-os-openconfig-plugin
+  label: PAN-OS OpenConfig Plugin
+  parent: productcategory-panorama
+- tag: productcategory-panorama-panorama-interconnect-plugin
+  label: Panorama Interconnect Plugin
+  parent: productcategory-panorama
+- tag: productcategory-panorama-ips-signature-converter-plugin
+  label: IPS Signature Converter Plugin
+  parent: productcategory-panorama
+- tag: productcategory-panorama-panorama-plugin-for-zero-touch-provisioning
+  label: Panorama Plugin for Zero Touch Provisioning
+  parent: productcategory-panorama
+- tag: productcategory-panorama-core
+  label: Core
+  parent: productcategory-panorama
+- tag: productcategory-panorama-sd-wan-for-ngfw-plugin
+  label: SD-WAN for NGFW Plugin
+  parent: productcategory-panorama
+- tag: productcategory-panorama-cisco-trustsec-plugin
+  label: Cisco TrustSec Plugin
+  parent: productcategory-panorama
+- tag: productcategory-sd-wan
+  label: SD-WAN
+  parent: productcategory
+- tag: productcategory-cortex-xsoar
+  label: Cortex XSOAR
+  parent: productcategory
+- tag: productcategory-fedramp
+  label: FedRAMP
+  parent: productcategory
+- tag: productcategory-hardware
+  label: Hardware
+  parent: productcategory
+- tag: productcategory-hardware-ion-series
+  label: ION-Series
+  parent: productcategory-hardware
+- tag: productcategory-hardware-m-series
+  label: M-Series
+  parent: productcategory-hardware
+- tag: productcategory-hardware-pa-series
+  label: PA-Series
+  parent: productcategory-hardware
+- tag: productcategory-hardware-wf-series
+  label: WF-Series
+  parent: productcategory-hardware
+- tag: productcategory-advanced-dns-security
+  label: Advanced DNS Security
+  parent: productcategory
+- tag: productcategory-cloud-ngfw-for-azure
+  label: Cloud NGFW for Azure
+  parent: productcategory
+- tag: productcategory-cloud-ngfw-for-azure-core
+  label: Core
+  parent: productcategory-cloud-ngfw-for-azure
+- tag: productcategory-cloud-ngfw-for-azure-panorama-plugin-for-azure
+  label: Panorama Plugin for Azure
+  parent: productcategory-cloud-ngfw-for-azure
+- tag: productcategory-next-gen-trust-protection
+  label: Next-Generation Trust Protection
+  parent: productcategory
+- tag: productcategory-next-gen-trust-security
+  label: Next-Gen Trust Security
+  parent: productcategory
+- tag: productcategory-advanced-wildfire
+  label: Advanced Wildfire
+  parent: productcategory
+- tag: productcategory-strata-logging-service
+  label: Strata Logging Service
+  parent: productcategory
+- tag: productcategory-wildfire
+  label: Wildfire
+  parent: productcategory
+- tag: productcategory-advanced-threat-prevention
+  label: Advanced Threat Prevention
+  parent: productcategory
+- tag: productcategory-prisma-airs
+  label: Prisma AIRS
+  parent: productcategory
+- tag: productcategory-prisma-airs-ai-runtime-security-api-intercept
+  label: AI Runtime Security API Intercept
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-core
+  label: Core
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-ai-posture-management
+  label: AI Posture Management
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-ai-runtime-security-network-intercept
+  label: AI Runtime Security Network Intercept
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-ai-agent-security
+  label: AI Agent Security
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-ai-red-teaming
+  label: AI Red Teaming
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-ai-runtime-api
+  label: AI Runtime API
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-ai-runtime-firewall
+  label: AI Runtime Firewall
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-ai-model-security
+  label: AI Model Security
+  parent: productcategory-prisma-airs
+- tag: productcategory-prisma-airs-ai-supply-chain-security
+  label: AI Supply Chain Security
+  parent: productcategory-prisma-airs
+- tag: productcategory-strata-multitenant-cloud-manager
+  label: Strata Multitenant Cloud Manager
+  parent: productcategory
+- tag: productcategory-prisma-browser
+  label: Prisma Browser
+  parent: productcategory
+- tag: productcategory-advanced-url-filtering
+  label: Advanced URL Filtering
+  parent: productcategory
+- tag: productcategory-device-security
+  label: Device Security
+  parent: productcategory
+- tag: productcategory-advanced-ip-defense
+  label: Advanced IP Defense
+  parent: productcategory
+- tag: productcategory-saas-agent-security
+  label: SaaS Agent Security
+  parent: productcategory
+- tag: productcategory-ai-powered-autonomous-dem
+  label: AI-Powered Autonomous DEM
+  parent: productcategory
+- tag: productcategory-prisma-agent
+  label: Prisma Agent
+  parent: productcategory
+- tag: feature-category
+  label: Feature Category
+  kind: category
+- tag: feature-category-virtualsystems
+  label: Virtual Systems
+  parent: feature-category
+- tag: feature-category-device-id
+  label: Device-ID
+  parent: feature-category
+- tag: feature-category-threatprevention
+  label: Threat Prevention
+  parent: feature-category
+- tag: feature-category-mobile-security
+  label: Mobile Security
+  parent: feature-category
+- tag: feature-category-threat-intelligence
+  label: Threat Intelligence
+  parent: feature-category
+- tag: feature-category-decryption
+  label: Decryption
+  parent: feature-category
+- tag: feature-category-cloud-management-ngfws
+  label: Cloud Management of NGFWs
+  parent: feature-category
+- tag: feature-category-authentication
+  label: Authentication
+  parent: feature-category
+- tag: feature-category-subscription-tenant-management
+  label: Subscription & Tenant Management
+  parent: feature-category
+- tag: feature-category-networkintegration
+  label: Network Integration
+  parent: feature-category
+- tag: feature-category-installation
+  label: Installation
+  parent: feature-category
+- tag: feature-category-self-serve
+  label: Self Serve
+  parent: feature-category
+- tag: feature-category-run
+  label: Run
+  parent: feature-category
+- tag: feature-category-plugins
+  label: Plugins
+  parent: feature-category
+- tag: feature-category-deployment
+  label: Deployment
+  parent: feature-category
+- tag: feature-category-policy
+  label: Policy
+  parent: feature-category
+- tag: feature-category-remote-networks
+  label: Remote Networks
+  parent: feature-category
+- tag: feature-category-qos
+  label: QoS
+  parent: feature-category
+- tag: feature-category-zone-and-dos-protection
+  label: Zone and DoS Protection
+  parent: feature-category
+- tag: feature-category-government
+  label: Government
+  parent: feature-category
+- tag: feature-category-adem-self-serve
+  label: Autonomous DEM Self-Serve
+  parent: feature-category
+- tag: feature-category-code-and-build
+  label: Code & Build
+  parent: feature-category
+- tag: feature-category-vpns
+  label: VPNs
+  parent: feature-category
+- tag: feature-category-ztna-connector
+  label: ZTNA Connector
+  parent: feature-category
+- tag: feature-category-analysis
+  label: Analysis
+  parent: feature-category
+- tag: feature-category-cloud-infrastructure-protection
+  label: Cloud Infrastructure Protection
+  parent: feature-category
+- tag: feature-category-insights
+  label: Insights
+  parent: feature-category
+- tag: feature-category-mobile-users
+  label: Mobile Users
+  parent: feature-category
+- tag: feature-category-tenant-management
+  label: Tenant Management
+  parent: feature-category
+- tag: feature-category-service-connections
+  label: Service Connections
+  parent: feature-category
+- tag: feature-category-service-infrastructure
+  label: Service Infrastructure
+  parent: feature-category
+- tag: feature-category-mobile-network-infrastructure
+  label: Mobile Network Infrastructure
+  parent: feature-category
+- tag: feature-category-device-associations
+  label: Device Associations
+  parent: feature-category
+- tag: feature-category-device-telemetry
+  label: Device Telemetry
+  parent: feature-category
+- tag: feature-category-deploy
+  label: Deploy
+  parent: feature-category
+- tag: feature-category-reportingandlogging
+  label: Reporting and Logging
+  parent: feature-category
+- tag: feature-category-certificatemanagement
+  label: Certificate Management
+  parent: feature-category
+- tag: feature-category-identify-and-access
+  label: Identity & Access
+  parent: feature-category
+- tag: feature-category-ztp
+  label: ZTP
+  parent: feature-category
+- tag: feature-category-devicemanagement
+  label: Device Management
+  parent: feature-category
+- tag: feature-category-containers
+  label: Containers
+  parent: feature-category
+- tag: feature-category-useridentification
+  label: User-ID
+  parent: feature-category
+- tag: feature-category-certification
+  label: Certification
+  parent: feature-category
+- tag: feature-category-highavailability
+  label: High Availability
+  parent: feature-category
+- tag: feature-category-public-cloud
+  label: Public Cloud
+  parent: feature-category
+- tag: feature-category-open-source-software
+  label: Open Source Software
+  parent: feature-category
+- tag: feature-category-initialconfiguration
+  label: Initial Configuration
+  parent: feature-category
+- tag: feature-category-urlfiltering
+  label: URL Filtering
+  parent: feature-category
+- tag: feature-category-dashboard
+  label: Dashboard
+  parent: feature-category
+- tag: feature-category-app-id
+  label: App-ID
+  parent: feature-category
+- tag: feature-category-explicit-proxy
+  label: Explicit Proxy
+  parent: feature-category
+- tag: feature-category-serverless
+  label: Serverless
+  parent: feature-category
+- tag: feature-category-content-release
+  label: Content Release
+  parent: feature-category
+- tag: feature-category-data-security
+  label: Data Security
+  parent: feature-category
+- tag: feature-category-cloud-services
+  label: Cloud Services
+  parent: feature-category
+- tag: feature-category-security-lifecycle-review-slr
+  label: Security Lifecycle Review (SLR)
+  parent: feature-category
+- tag: feature-category-prisma-access
+  label: Prisma Access
+  parent: feature-category
+- tag: feature-category-network-security
+  label: Network Security
+  parent: feature-category
+- tag: feature-category-prisma-sase
+  label: Prisma SASE
+  parent: feature-category
+- tag: feature-category-sase
+  label: SASE
+  parent: feature-category
+- tag: feature-category-post-quantum-cryptography
+  label: Post-Quantum Cryptography
+  parent: feature-category
+- tag: feature-category-network-security-agent
+  label: Network Security Agent
+  parent: feature-category
+- tag: informationtype
+  label: Information Type
+  kind: category
+- tag: informationtype-task
+  label: Task
+  parent: informationtype
+- tag: informationtype-incidents-and-alerts
+  label: Incidents & Alerts
+  parent: informationtype
+- tag: informationtype-new-feature
+  label: New Feature
+  parent: informationtype
+- tag: informationtype-developer
+  label: Developer
+  parent: informationtype
+- tag: informationtype-admin
+  label: Administration
+  parent: informationtype
+- tag: informationtype-user-guide
+  label: User Guide
+  parent: informationtype
+- tag: informationtype-autonomous-dem
+  label: Autonomous DEM
+  parent: informationtype
+- tag: informationtype-appliance
+  label: Appliance
+  parent: informationtype
+- tag: informationtype-activation-and-onboarding
+  label: Activation & Onboarding
+  parent: informationtype
+- tag: informationtype-log-reference
+  label: Log Reference
+  parent: informationtype
+- tag: informationtype-strata-cloud-manager
+  label: Strata Cloud Manager
+  parent: informationtype
+- tag: informationtype-deployment
+  label: Deployment
+  parent: informationtype
+- tag: informationtype-cloudblades
+  label: CloudBlades
+  parent: informationtype
+- tag: informationtype-integrations
+  label: Integrations
+  parent: informationtype
+- tag: informationtype-experts-corner
+  label: Experts Corner
+  parent: informationtype
+- tag: informationtype-private-cloud
+  label: Private Cloud
+  parent: informationtype
+- tag: informationtype-interoperability
+  label: Interoperability
+  parent: informationtype
+- tag: informationtype-networking
+  label: Networking
+  parent: informationtype
+- tag: informationtype-getting-started
+  label: Getting Started
+  parent: informationtype
+- tag: informationtype-usecase
+  label: Use Case
+  parent: informationtype
+- tag: informationtype-infographic
+  label: Infographic
+  parent: informationtype
+- tag: informationtype-upgrade
+  label: Upgrade
+  parent: informationtype
+- tag: informationtype-release-note
+  label: Release Notes
+  parent: informationtype
+- tag: informationtype-bestpractice
+  label: Best Practice
+  parent: informationtype
+- tag: informationtype-aiops
+  label: AIOps
+  parent: informationtype
+- tag: informationtype-reference
+  label: Reference
+  parent: informationtype
+- tag: informationtype-help
+  label: Help
+  parent: informationtype
+- tag: informationtype-translated
+  label: Translated
+  parent: informationtype
+- tag: informationtype-prisma-sase
+  label: Prisma SASE
+  parent: informationtype
+- tag: informationtype-troubleshooting
+  label: Troubleshooting
+  parent: informationtype
+- tag: informationtype-china-administration
+  label: China Administration
+  parent: informationtype
+- tag: informationtype-public-cloud
+  label: Public Cloud
+  parent: informationtype
+- tag: informationtype-quickstart
+  label: Quick Start
+  parent: informationtype
+- tag: informationtype-video
+  label: Video
+  parent: informationtype
+- tag: informationtype-concept
+  label: Concept
+  parent: informationtype
+- tag: informationtype-strata-logging-service
+  label: Strata Logging Service
+  parent: informationtype
+- tag: informationtype-quantum-security-administration
+  label: Quantum Security
+  parent: informationtype
+- tag: informationtype-security-policy-administration
+  label: Security Policy
+  parent: informationtype
+- tag: informationtype-ipsec-vpn-administration
+  label: IPsec VPN
+  parent: informationtype
+- tag: informationtype-decryption-administration
+  label: Decryption
+  parent: informationtype
+- tag: informationtype-qos-admin
+  label: Quality of Service
+  parent: informationtype
+- tag: informationtype-device-id
+  label: Device-ID
+  parent: informationtype
+- tag: informationtype-data-security
+  label: Data Security
+  parent: informationtype
+- tag: informationtype-behavior-threats
+  label: Behavior Threats
+  parent: informationtype
+- tag: informationtype-custom-application-id-and-threat-signatures
+  label: Custom Application IDs and Threat Signatures
+  parent: informationtype
+- tag: informationtype-subscription-tenant-management
+  label: Subscription & Tenant Management
+  parent: informationtype
+- tag: informationtype-saas-security-inline
+  label: SaaS Security Inline
+  parent: informationtype
+- tag: informationtype-ai-red-teaming
+  label: AI Red Teaming
+  parent: informationtype
+- tag: informationtype-identity-and-access
+  label: Identity & Access
+  parent: informationtype
+- tag: informationtype-cloud-identity-engine
+  label: Cloud Identity Engine
+  parent: informationtype
+- tag: informationtype-sspm
+  label: SSPM
+  parent: informationtype
+- tag: informationtype-navigation
+  label: Navigation
+  parent: informationtype
+- tag: informationtype-advanced-device-id-admin
+  label: Advanced Device-ID Administration
+  parent: informationtype
+- tag: informationtype-enterprise-administration
+  label: Enterprise Administration
+  parent: informationtype
+- tag: informationtype-ai-model-security
+  label: AI Model Security
+  parent: informationtype
+- tag: informationtype-custom-application-id-signature
+  label: Custom Application IDs and Signatures
+  parent: informationtype
+- tag: informationtype-app-id
+  label: App-ID
+  parent: informationtype
+- tag: informationtype-integrations-early-access
+  label: Integrations (Early Access)
+  parent: informationtype
+- tag: informationtype-ai-agent-identity
+  label: AI Agent Identity
+  parent: informationtype
+- tag: informationtype-ai-supply-chain-security
+  label: AI Supply Chain Security
+  parent: informationtype
+- tag: informationtype-ai-runtime-security
+  label: AI Runtime Security
+  parent: informationtype
+- tag: informationtype-ai-inventory
+  label: AI Inventory
+  parent: informationtype
+- tag: informationtype-ai-gateway
+  label: AI Gateway
+  parent: informationtype
+- tag: informationtype-prisma-airs-activation-onboarding
+  label: Prisma AIRS Activation & Onboarding
+  parent: informationtype
+- tag: informationtype-prisma-airs-getting-started
+  label: Prisma AIRS Getting Started
+  parent: informationtype
+- tag: informationtype-prisma-airs-release-notes
+  label: Prisma AIRS Release Notes
+  parent: informationtype
+- tag: informationtype-network-security-agent
+  label: Network Security Agent
+  parent: informationtype
+- tag: feature
+  label: Feature
+  kind: category
+- tag: feature-pa-500-firewall
+  label: PA-500 Firewall
+  parent: feature
+- tag: feature-gre-tunnels
+  label: GRE Tunnels
+  parent: feature
+- tag: feature-5g-security
+  label: 5G Security
+  parent: feature
+- tag: feature-pa-800-series
+  label: PA-800 Series
+  parent: feature
+- tag: feature-activity-reports
+  label: Activity Reports
+  parent: feature
+- tag: feature-pa-440
+  label: PA-440 Firewall
+  parent: feature
+- tag: feature-saml
+  label: SAML
+  parent: feature
+- tag: feature-telemetry
+  label: Telemetry
+  parent: feature
+- tag: feature-context-switch
+  label: Context Switch
+  parent: feature
+- tag: feature-ipsec
+  label: IPSec
+  parent: feature
+- tag: feature-dos-protection
+  label: DoS Protection
+  parent: feature
+- tag: feature-build-your-dashboard
+  label: Build Your Dashboard
+  parent: feature
+- tag: feature-poe
+  label: PoE
+  parent: feature
+- tag: feature-nutanix
+  label: Nutanix
+  parent: feature
+- tag: feature-fips
+  label: FIPS
+  parent: feature
+- tag: feature-tunnel
+  label: Tunnel
+  parent: feature
+- tag: feature-pa-3050-firewall
+  label: PA-3050 Firewall
+  parent: feature
+- tag: feature-session-settings
+  label: Session Settings
+  parent: feature
+- tag: feature-bootstrapping
+  label: Bootstrapping
+  parent: feature
+- tag: feature-quantum-security
+  label: Quantum Security
+  parent: feature
+- tag: feature-threat-logs
+  label: Threat Log
+  parent: feature
+- tag: feature-openconfig
+  label: OpenConfig
+  parent: feature
+- tag: feature-ion-9000
+  label: ION 9000
+  parent: feature
+- tag: feature-gp-portal
+  label: GlobalProtect Portal
+  parent: feature
+- tag: feature-tacacs
+  label: TACACS+
+  parent: feature
+- tag: feature-virtual-router
+  label: Virtual Router
+  parent: feature
+- tag: feature-scep
+  label: SCEP
+  parent: feature
+- tag: feature-kubernetes
+  label: Kubernetes
+  parent: feature
+- tag: feature-gke
+  label: GKE
+  parent: feature
+- tag: feature-tags
+  label: Tags
+  parent: feature
+- tag: feature-ocsp
+  label: OCSP
+  parent: feature
+- tag: feature-m-600-appliance
+  label: M-600 Appliance
+  parent: feature
+- tag: feature-ion-5200
+  label: ION 5200
+  parent: feature
+- tag: feature-address-objects
+  label: Address Objects
+  parent: feature
+- tag: feature-pa-5050-firewall
+  label: PA-5050 Firewall
+  parent: feature
+- tag: feature-dhcp
+  label: DHCP
+  parent: feature
+- tag: feature-http
+  label: HTTP
+  parent: feature
+- tag: feature-config-log
+  label: Configuration Log
+  parent: feature
+- tag: feature-allow-list
+  label: Allow List
+  parent: feature
+- tag: feature-pa-5400-series
+  label: PA-5400 Series
+  parent: feature
+- tag: feature-log-forwarding
+  label: Log Forwarding
+  parent: feature
+- tag: feature-app-override
+  label: App Override
+  parent: feature
+- tag: feature-gp-100-appliance
+  label: GP-100 Appliance
+  parent: feature
+- tag: feature-syslog
+  label: Syslog
+  parent: feature
+- tag: feature-tcp
+  label: TCP
+  parent: feature
+- tag: feature-pa-5450
+  label: PA-5450 Firewall
+  parent: feature
+- tag: feature-pa-3000-series
+  label: PA-3000 Series
+  parent: feature
+- tag: feature-nat
+  label: NAT
+  parent: feature
+- tag: feature-redistribution
+  label: Redistribution
+  parent: feature
+- tag: feature-botnet-reports
+  label: Botnet Reports
+  parent: feature
+- tag: feature-ssl-vpn
+  label: SSL VPN
+  parent: feature
+- tag: feature-pa-5410-firewall
+  label: PA-5410 Firewall
+  parent: feature
+- tag: feature-pa-7500-series
+  label: PA-7500 Series
+  parent: feature
+- tag: feature-pa-5220-firewall
+  label: PA-5220 Firewall
+  parent: feature
+- tag: feature-pan-db
+  label: PAN-DB
+  parent: feature
+- tag: feature-microsoft-azure-government-cloud
+  label: Microsoft Azure Government Cloud
+  parent: feature
+- tag: feature-block-list
+  label: Block List
+  parent: feature
+- tag: feature-custom-signatures
+  label: Custom Signatures
+  parent: feature
+- tag: feature-hip-match-log
+  label: HIP Match Log
+  parent: feature
+- tag: feature-authentication-sequence
+  label: Authentication Sequence
+  parent: feature
+- tag: feature-tap-mode
+  label: Tap Mode
+  parent: feature
+- tag: feature-pa-1400-series
+  label: PA-1400 Series
+  parent: feature
+- tag: feature-vmware-vcloud-air
+  label: VMware vCloud Air
+  parent: feature
+- tag: feature-pa-450r-firewall
+  label: PA-450R Firewall
+  parent: feature
+- tag: feature-ssl-inbound-inspection
+  label: SSL Inbound Inspection
+  parent: feature
+- tag: feature-ntp
+  label: NTP
+  parent: feature
+- tag: feature-microsoft-azure
+  label: Microsoft Azure
+  parent: feature
+- tag: feature-contributor
+  label: Contributor
+  parent: feature
+- tag: feature-file-blocking
+  label: File Blocking
+  parent: feature
+- tag: feature-pa-5060-firewall
+  label: PA-5060 Firewall
+  parent: feature
+- tag: feature-pa-445-firewall
+  label: PA-445 Firewall
+  parent: feature
+- tag: feature-vwire
+  label: Virtual Wire
+  parent: feature
+- tag: feature-user-id-agent
+  label: User-ID agent
+  parent: feature
+- tag: feature-pa-5445-firewall
+  label: PA-5445 Firewall
+  parent: feature
+- tag: feature-cli
+  label: CLI
+  parent: feature
+- tag: feature-cipher-suites
+  label: Cipher Suites
+  parent: feature
+- tag: feature-kerberos
+  label: Kerberos
+  parent: feature
+- tag: feature-app-id-cloud-engine
+  label: App-ID Cloud Engine
+  parent: feature
+- tag: feature-data-filtering-log
+  label: Data Filtering Log
+  parent: feature
+- tag: feature-decryption-port-mirroring
+  label: Decryption Port Mirroring
+  parent: feature
+- tag: feature-pa-5250-firewall
+  label: PA-5250 Firewall
+  parent: feature
+- tag: feature-device-groups
+  label: Device Groups
+  parent: feature
+- tag: feature-pa-3260-firewall
+  label: PA-3260 Firewall
+  parent: feature
+- tag: feature-satellite
+  label: Satellite
+  parent: feature
+- tag: feature-pa-3020-firewall
+  label: PA-3020 Firewall
+  parent: feature
+- tag: feature-m-500-appliance
+  label: M-500 Appliance
+  parent: feature
+- tag: feature-gp-app
+  label: GlobalProtect App
+  parent: feature
+- tag: feature-pa-5280-firewall
+  label: PA-5280 Firewall
+  parent: feature
+- tag: feature-data-filtering
+  label: Data Filtering
+  parent: feature
+- tag: feature-pa-400-series
+  label: PA-400 Series
+  parent: feature
+- tag: feature-pa-5000-series
+  label: PA-5000 Series
+  parent: feature
+- tag: feature-antivirus
+  label: Antivirus
+  parent: feature
+- tag: feature-wildfire-submissions-log
+  label: WildFire Submissions Log
+  parent: feature
+- tag: feature-gp-gateway
+  label: GlobalProtect Gateway
+  parent: feature
+- tag: feature-wf-500b-appliance
+  label: WF-500-B Appliance
+  parent: feature
+- tag: feature-ips-signature-converter
+  label: IPS Signature Converter
+  parent: feature
+- tag: feature-external-dynamic-list
+  label: External Dynamic List
+  parent: feature
+- tag: feature-pa-455-5g-firewall
+  label: PA-455-5G Firewall
+  parent: feature
+- tag: feature-ace
+  label: Automated Correlation Engine
+  parent: feature
+- tag: feature-dynamic-user-groups
+  label: Dynamic User Groups
+  parent: feature
+- tag: feature-pa-5260-firewall
+  label: PA-5260 Firewall
+  parent: feature
+- tag: feature-partner
+  label: Partner
+  parent: feature
+- tag: feature-pa-410r-firewall
+  label: PA-410R Firewall
+  parent: feature
+- tag: feature-dynamic-address-groups
+  label: Dynamic Address Groups
+  parent: feature
+- tag: feature-x-auth
+  label: X-Auth
+  parent: feature
+- tag: feature-ssl-forward-proxy
+  label: SSL Forward Proxy
+  parent: feature
+- tag: feature-applications
+  label: Applications
+  parent: feature
+- tag: feature-active-passive
+  label: Active-Passive
+  parent: feature
+- tag: feature-pa-200
+  label: PA-200
+  parent: feature
+- tag: feature-security-events
+  label: Security Events
+  parent: feature
+- tag: feature-roles
+  label: Roles
+  parent: feature
+- tag: feature-m-300-appliance
+  label: M-300 Appliance
+  parent: feature
+- tag: feature-ts-agent
+  label: Terminal Server Agent
+  parent: feature
+- tag: feature-cisco-csp
+  label: Cisco CSP
+  parent: feature
+- tag: feature-search
+  label: Search
+  parent: feature
+- tag: feature-dynamic-updates
+  label: Dynamic Updates
+  parent: feature
+- tag: feature-packet-capture
+  label: Packet Capture
+  parent: feature
+- tag: feature-ecmp
+  label: ECMP
+  parent: feature
+- tag: feature-google-cloud-platform
+  label: Google Cloud Platform
+  parent: feature
+- tag: feature-pa-5420-firewall
+  label: PA-5420 Firewall
+  parent: feature
+- tag: feature-xml-api
+  label: XML API
+  parent: feature
+- tag: feature-playbook
+  label: Playbook
+  parent: feature
+- tag: feature-pbf
+  label: Policy Based Forwarding
+  parent: feature
+- tag: feature-app-scope
+  label: App-Scope
+  parent: feature
+- tag: feature-network-packet-broker
+  label: Network Packet Broker
+  parent: feature
+- tag: feature-security-profiles
+  label: Security Profiles
+  parent: feature
+- tag: feature-snmp
+  label: SNMP
+  parent: feature
+- tag: feature-cloud
+  label: Cloud
+  parent: feature
+- tag: feature-pa-7500-firewall
+  label: PA-7500 Firewall
+  parent: feature
+- tag: feature-m-200-appliance
+  label: M-200 Appliance
+  parent: feature
+- tag: feature-zones
+  label: Zones
+  parent: feature
+- tag: feature-script
+  label: Script
+  parent: feature
+- tag: feature-signatures
+  label: Signatures
+  parent: feature
+- tag: feature-ion-3200
+  label: ION 3200
+  parent: feature
+- tag: feature-alarms
+  label: Alarms
+  parent: feature
+- tag: feature-crl
+  label: CRL
+  parent: feature
+- tag: feature-cloud-identity-agent
+  label: Cloud Identity Agent
+  parent: feature
+- tag: feature-certificate-profile
+  label: Certificate Profile
+  parent: feature
+- tag: feature-ion-2000
+  label: ION 2000
+  parent: feature
+- tag: feature-admin-access
+  label: Admin Access
+  parent: feature
+- tag: feature-alibaba-cloud
+  label: Alibaba Cloud
+  parent: feature
+- tag: feature-openstack
+  label: OpenStack
+  parent: feature
+- tag: feature-access-domain
+  label: Access Domain
+  parent: feature
+- tag: feature-apns
+  label: APNs
+  parent: feature
+- tag: feature-virtual-appliance
+  label: Virtual Appliance
+  parent: feature
+- tag: feature-pa-220-firewall
+  label: PA-220 Firewall
+  parent: feature
+- tag: feature-configuration
+  label: Configuration File
+  parent: feature
+- tag: feature-safe-search
+  label: Safe Search
+  parent: feature
+- tag: feature-command
+  label: Command
+  parent: feature
+- tag: feature-ospf
+  label: OSPF
+  parent: feature
+- tag: feature-url-filtering-profile
+  label: URL Filtering Profile
+  parent: feature
+- tag: feature-authentication-policy
+  label: Authentication Policy
+  parent: feature
+- tag: feature-traffic-logs
+  label: Traffic Log
+  parent: feature
+- tag: feature-active-active
+  label: Active-Active
+  parent: feature
+- tag: feature-pa-450
+  label: PA-450 Firewall
+  parent: feature
+- tag: feature-pa-450r-5g-firewall
+  label: PA-450R-5G Firewall
+  parent: feature
+- tag: feature-configuration2
+  label: Configuration
+  parent: feature
+- tag: feature-netflow
+  label: NetFlow
+  parent: feature
+- tag: feature-large-scale-vpn
+  label: Large Scale VPN
+  parent: feature
+- tag: feature-pa-220r-firewall
+  label: PA-220R Firewall
+  parent: feature
+- tag: feature-ion-1200
+  label: ION 1200
+  parent: feature
+- tag: feature-tunnel-inspection
+  label: Tunnel Inspection
+  parent: feature
+- tag: feature-response-page
+  label: Response Page
+  parent: feature
+- tag: feature-multicast
+  label: Multicast
+  parent: feature
+- tag: feature-aks
+  label: AKS
+  parent: feature
+- tag: feature-ssh-proxy
+  label: SSH Proxy
+  parent: feature
+- tag: feature-group-mapping
+  label: Group Mapping
+  parent: feature
+- tag: feature-policy-optimizer
+  label: Policy Optimizer
+  parent: feature
+- tag: feature-aws-govcloud
+  label: AWS GovCloud
+  parent: feature
+- tag: feature-radius
+  label: RADIUS
+  parent: feature
+- tag: feature-url-filtering-log
+  label: URL Filtering Log
+  parent: feature
+- tag: feature-cisco-trustsec
+  label: Cisco TrustSec
+  parent: feature
+- tag: feature-pa-4000-series
+  label: PA-4000 Series
+  parent: feature
+- tag: feature-pa-3420-firewall
+  label: PA-3420 Firewall
+  parent: feature
+- tag: feature-acc
+  label: ACC
+  parent: feature
+- tag: feature-m-series-appliance
+  label: M-Series Appliance
+  parent: feature
+- tag: feature-vmware-nsx
+  label: VMware NSX
+  parent: feature
+- tag: feature-portal
+  label: Portal
+  parent: feature
+- tag: feature-minemeld
+  label: MineMeld
+  parent: feature
+- tag: feature-registration
+  label: Registration
+  parent: feature
+- tag: feature-wf-500-appliance
+  label: WF-500 Appliance
+  parent: feature
+- tag: feature-pa-3200-series
+  label: PA-3200 Series
+  parent: feature
+- tag: feature-aws
+  label: AWS
+  parent: feature
+- tag: feature-pa-3400-series
+  label: PA-3400 Series
+  parent: feature
+- tag: feature-m-100-appliance
+  label: M-100 Appliance
+  parent: feature
+- tag: feature-pa-850-firewall
+  label: PA-850 Firewall
+  parent: feature
+- tag: feature-sctp
+  label: SCTP
+  parent: feature
+- tag: feature-pa-820-firewall
+  label: PA-820 Firewall
+  parent: feature
+- tag: feature-pa-3060-firewall
+  label: PA-3060 Firewall
+  parent: feature
+- tag: feature-authentication-profile
+  label: Authentication Profile
+  parent: feature
+- tag: feature-vulnerability-protection
+  label: Vulnerability Protection
+  parent: feature
+- tag: feature-directory-sync-service
+  label: Directory Sync
+  parent: feature
+- tag: feature-layer-2
+  label: Layer 2
+  parent: feature
+- tag: feature-pa-7000-series
+  label: PA-7000 Series
+  parent: feature
+- tag: feature-web-interface
+  label: Web Interface
+  parent: feature
+- tag: feature-correlation-log
+  label: Correlation Log
+  parent: feature
+- tag: feature-ingestion
+  label: Ingestion
+  parent: feature
+- tag: feature-mfa
+  label: MFA
+  parent: feature
+- tag: feature-ike
+  label: IKE
+  parent: feature
+- tag: feature-logs
+  label: Logs
+  parent: feature
+- tag: feature-vlan
+  label: VLAN
+  parent: feature
+- tag: feature-dns
+  label: DNS
+  parent: feature
+- tag: feature-user-mapping
+  label: User Mapping
+  parent: feature
+- tag: feature-pa-455-firewall
+  label: PA-455 Firewall
+  parent: feature
+- tag: feature-software-updates
+  label: Software Updates
+  parent: feature
+- tag: feature-kvm
+  label: KVM
+  parent: feature
+- tag: feature-site-to-site-vpn
+  label: Site-to-Site VPN
+  parent: feature
+- tag: feature-master-key
+  label: Master Key
+  parent: feature
+- tag: feature-pa-410r-5g-firewall
+  label: PA-410R-5G Firewall
+  parent: feature
+- tag: feature-pa-5440-firewall
+  label: PA-5440 Firewall
+  parent: feature
+- tag: feature-mgt
+  label: Management Interface
+  parent: feature
+- tag: feature-eks
+  label: EKS
+  parent: feature
+- tag: feature-integration
+  label: Integration
+  parent: feature
+- tag: feature-ion-3000
+  label: ION 3000
+  parent: feature
+- tag: feature-pdf-summary-reports
+  label: PDF Summary Reports
+  parent: feature
+- tag: feature-pa-3440-firewall
+  label: PA-3440 Firewall
+  parent: feature
+- tag: feature-static-routes
+  label: Static Routes
+  parent: feature
+- tag: feature-automation
+  label: Automation
+  parent: feature
+- tag: feature-pa-460
+  label: PA-460 Firewall
+  parent: feature
+- tag: feature-custom-applications
+  label: Custom Applications
+  parent: feature
+- tag: feature-pa-7050-firewall
+  label: PA-7050 Firewall
+  parent: feature
+- tag: feature-hsm
+  label: HSM
+  parent: feature
+- tag: feature-email-notification
+  label: Email Notification
+  parent: feature
+- tag: feature-interfaces
+  label: Interfaces
+  parent: feature
+- tag: feature-ion-9200
+  label: ION 9200
+  parent: feature
+- tag: feature-templates
+  label: Templates
+  parent: feature
+- tag: feature-microsoft-hyper-v
+  label: Microsoft Hyper-V
+  parent: feature
+- tag: feature-service-route
+  label: Service Route
+  parent: feature
+- tag: feature-mapping
+  label: Mapping
+  parent: feature
+- tag: feature-collector-group
+  label: Collector Group
+  parent: feature
+- tag: feature-pa-3250-firewall
+  label: PA-3250 Firewall
+  parent: feature
+- tag: feature-ion-1200-s
+  label: ION 1200-S
+  parent: feature
+- tag: feature-layer-3
+  label: Layer 3
+  parent: feature
+- tag: feature-url-category
+  label: URL Category
+  parent: feature
+- tag: feature-rip
+  label: RIP
+  parent: feature
+- tag: feature-licensing
+  label: Licensing
+  parent: feature
+- tag: feature-common-criteria
+  label: Common Criteria
+  parent: feature
+- tag: feature-decryption-policy
+  label: Decryption Policy
+  parent: feature
+- tag: feature-upgrade-downgrade
+  label: Upgrade-Downgrade
+  parent: feature
+- tag: feature-lacp
+  label: LACP
+  parent: feature
+- tag: feature-pa-3220-firewall
+  label: PA-3220 Firewall
+  parent: feature
+- tag: feature-objects
+  label: Objects
+  parent: feature
+- tag: feature-system-log
+  label: System Log
+  parent: feature
+- tag: feature-m-700-appliance
+  label: M-700 Appliance
+  parent: feature
+- tag: feature-pa-7080-firewall
+  label: PA-7080 Firewall
+  parent: feature
+- tag: feature-zone-protection
+  label: Zone Protection
+  parent: feature
+- tag: feature-saas-policy-recommendation
+  label: SaaS Policy Recommendation
+  parent: feature
+- tag: feature-clientless-vpn
+  label: Clientless VPN
+  parent: feature
+- tag: feature-pa-410-firewall
+  label: PA-410 Firewall
+  parent: feature
+- tag: feature-ion-1000
+  label: ION 1000
+  parent: feature
+- tag: feature-api
+  label: API
+  parent: feature
+- tag: feature-icmp
+  label: ICMP
+  parent: feature
+- tag: feature-alg
+  label: ALG
+  parent: feature
+- tag: feature-python
+  label: Python
+  parent: feature
+- tag: feature-udp
+  label: UDP
+  parent: feature
+- tag: feature-oracle-cloud-infrastructure
+  label: Oracle Cloud Infrastructure
+  parent: feature
+- tag: feature-bfd
+  label: BFD
+  parent: feature
+- tag: feature-pa-1410-firewall
+  label: PA-1410 Firewall
+  parent: feature
+- tag: feature-custom-reports
+  label: Custom Reports
+  parent: feature
+- tag: feature-gtp
+  label: GTP
+  parent: feature
+- tag: feature-bgp
+  label: BGP
+  parent: feature
+- tag: feature-pa-415-firewall
+  label: PA-415 Firewall
+  parent: feature
+- tag: feature-captive-portal
+  label: Captive Portal
+  parent: feature
+- tag: feature-cytool
+  label: Cytool
+  parent: feature
+- tag: feature-hip
+  label: HIP
+  parent: feature
+- tag: feature-pa-1420-firewall
+  label: PA-1420 Firewall
+  parent: feature
+- tag: feature-ldap
+  label: LDAP
+  parent: feature
+- tag: feature-vmware-esxi
+  label: VMware ESXi
+  parent: feature
+- tag: feature-vm-information-sources
+  label: VM Information Sources
+  parent: feature
+- tag: feature-phishing-prevention
+  label: Phishing Prevention
+  parent: feature
+- tag: feature-pa-5430-firewall
+  label: PA-5430 firewall
+  parent: feature
+- tag: feature-pa-3410-firewall
+  label: PA-3410 Firewall
+  parent: feature
+- tag: feature-dashboard
+  label: Dashboard
+  parent: feature
+- tag: feature-cisco-aci
+  label: Cisco ACI
+  parent: feature
+- tag: feature-lldp
+  label: LLDP
+  parent: feature
+- tag: feature-alerts
+  label: Alerts
+  parent: feature
+- tag: feature-ion-7000
+  label: ION 7000
+  parent: feature
+- tag: feature-security-policy
+  label: Security Policy
+  parent: feature
+- tag: feature-log-collector
+  label: Log Collector
+  parent: feature
+- tag: feature-citrix-sdx
+  label: Citrix SDX
+  parent: feature
+- tag: feature-commit
+  label: Commit
+  parent: feature
+- tag: feature-pa-5200-series
+  label: PA-5200 Series
+  parent: feature
+- tag: feature-pa-3430-firewall
+  label: PA-3430 Firewall
+  parent: feature
+- tag: feature-pa-2000-series
+  label: PA-2000 Series
+  parent: feature
+- tag: feature-cisco-encs
+  label: Cisco ENCS
+  parent: feature
+- tag: feature-powershell
+  label: Powershell
+  parent: feature
+- tag: feature-pa-415-5g-firewall
+  label: PA-415-5G Firewall
+  parent: feature
+- tag: feature-panorama-interconnect
+  label: Panorama Interconnect
+  parent: feature
+- tag: feature-anti-spyware
+  label: Anti-spyware
+  parent: feature
+- tag: feature-pa-400r-firewall
+  label: PA-400R Firewall
+  parent: feature
+- tag: feature-services
+  label: Services
+  parent: feature
+- tag: feature-mobile-device-management
+  label: Mobile Device Management
+  parent: feature
+- tag: feature-decryption
+  label: Decryption
+  parent: feature
+- tag: feature-access
+  label: Access
+  parent: feature
+- tag: feature-deployment
+  label: Deployment
+  parent: feature
+- tag: feature-policy
+  label: Policy
+  parent: feature
+- tag: feature-migration
+  label: Migration
+  parent: feature
+- tag: feature-analysis
+  label: Analysis
+  parent: feature
+- tag: feature-insights
+  label: Insights
+  parent: feature
+- tag: feature-identity
+  label: Identity
+  parent: feature
+- tag: feature-networking
+  label: Networking
+  parent: feature
+- tag: feature-administration
+  label: Administration
+  parent: feature
+- tag: feature-analytics
+  label: Analytics
+  parent: feature
+- tag: feature-license
+  label: License
+  parent: feature
+- tag: feature-queries
+  label: Queries
+  parent: feature
+- tag: feature-quantum-safe-security-app
+  label: Quantum-Safe Security App
+  parent: feature
+- tag: feature-quantum-safe-security
+  label: Quantum-Safe Security
+  parent: feature
+- tag: feature-device-id
+  label: Device id
+  parent: feature
+- tag: feature-user-id
+  label: User id
+  parent: feature
+- tag: feature-multi-tenant
+  label: Multi tenant
+  parent: feature
+- tag: feature-installation-or-deployment
+  label: Installation or deployment
+  parent: feature
+- tag: feature-best-practice-adoption
+  label: Best practice adoption
+  parent: feature
+- tag: feature-mobile-security
+  label: Mobile security
+  parent: feature
+- tag: feature-reporting-and-logging
+  label: Reporting and logging
+  parent: feature
+- tag: feature-best-practices
+  label: Best practices
+  parent: feature
+- tag: feature-device-management
+  label: Device management
+  parent: feature
+- tag: feature-threat-prevention
+  label: Threat prevention
+  parent: feature
+- tag: feature-remote-networks
+  label: Remote networks
+  parent: feature
+- tag: feature-vpns
+  label: Vpns
+  parent: feature
+- tag: feature-initial-configuration
+  label: Initial configuration
+  parent: feature
+- tag: feature-machine-learning
+  label: Machine learning
+  parent: feature
+- tag: feature-next-gen-trust-protection
+  label: Next gen trust protection
+  parent: feature
+- tag: feature-mobile-users
+  label: Mobile users
+  parent: feature
+- tag: feature-service-connections
+  label: Service connections
+  parent: feature
+- tag: feature-network-security
+  label: Network security
+  parent: feature
+- tag: feature-service-infrastructure
+  label: Service infrastructure
+  parent: feature
+- tag: feature-url-filtering
+  label: Url filtering
+  parent: feature
+- tag: feature-mobile-network-infrastructure
+  label: Mobile network infrastructure
+  parent: feature
+- tag: feature-investigation-and-response
+  label: Investigation and response
+  parent: feature
+- tag: feature-dashboard-and-reports
+  label: Dashboard and reports
+  parent: feature
+- tag: feature-network-integration
+  label: Network integration
+  parent: feature
+- tag: feature-ztp
+  label: ZTP
+  parent: feature
+- tag: feature-certificate-management
+  label: Certificate management
+  parent: feature
+- tag: feature-cloud-ip-tag-collector
+  label: Cloud IP Tag Collector
+  parent: feature
+- tag: feature-virtual-systems
+  label: Virtual systems
+  parent: feature
+- tag: feature-app-id
+  label: App id
+  parent: feature
+- tag: feature-pa-550-firewall
+  label: PA-550 Firewall
+  parent: feature
+- tag: feature-pa-5500-series
+  label: PA-5500 Series
+  parent: feature
+- tag: feature-pa-540-firewall
+  label: PA-540 Firewall
+  parent: feature
+- tag: feature-pa-5550-firewall
+  label: PA-5550 Firewall
+  parent: feature
+- tag: feature-pa-5580-firewall
+  label: PA-5580 Firewall
+  parent: feature
+- tag: feature-pa-555-poe-firewall
+  label: PA-555-POE Firewall
+  parent: feature
+- tag: feature-pa-510-firewall
+  label: PA-510 Firewall
+  parent: feature
+- tag: feature-multi-cloud-security-fabric
+  label: Multi-Cloud Security Fabric
+  parent: feature
+- tag: feature-pa-505-firewall
+  label: PA-505 Firewall
+  parent: feature
+- tag: feature-msf
+  label: MSF
+  parent: feature
+- tag: feature-pa-560-firewall
+  label: PA-560 Firewall
+  parent: feature
+- tag: feature-pa-5540-firewall
+  label: PA-5540 Firewall
+  parent: feature
+- tag: feature-pa-5560-firewall
+  label: PA-5560 Firewall
+  parent: feature
+- tag: feature-pa-520-firewall
+  label: PA-520 Firewall
+  parent: feature
+- tag: feature-pa-455r-5g-firewall
+  label: PA-455R-5G Firewall
+  parent: feature
+- tag: feature-pa-5570-firewall
+  label: PA-5570 Firewall
+  parent: feature
+- tag: feature-ion-3545r
+  label: ION 3545r
+  parent: feature
+- tag: feature-pa-1510-poe-firewall
+  label: PA-1510-POE Firewall
+  parent: feature
+- tag: feature-pa-1520-poe-firewall
+  label: PA-1520-POE Firewall
+  parent: feature
+- tag: feature-pa-1530-poe-firewall
+  label: PA-1530-POE Firewall
+  parent: feature
+- tag: feature-pa-520-5g-firewall
+  label: PA-520-5G Firewall
+  parent: feature
+- tag: feature-pa-1500-series
+  label: PA-1500 Series
+  parent: feature
+- tag: feature-pa-50r-series
+  label: PA-50R Series
+  parent: feature
+- tag: feature-pa-3510-firewall
+  label: PA-3510 Firewall
+  parent: feature
+- tag: feature-pa-3520-firewall
+  label: PA-3520 Firewall
+  parent: feature
+- tag: feature-pa-3530-firewall
+  label: PA-3530 Firewall
+  parent: feature
+- tag: feature-pa-3540-firewall
+  label: PA-3540 Firewall
+  parent: feature
+- tag: feature-pa-5510-firewall
+  label: PA-5510 Firewall
+  parent: feature
+- tag: feature-pa-5520-firewall
+  label: PA-5520 Firewall
+  parent: feature
+- tag: feature-pa-5530-firewall
+  label: PA-5530 Firewall
+  parent: feature
+- tag: feature-pa-3500-series
+  label: PA-3500 Series
+  parent: feature
+- tag: feature-pa-54r-poe-firewall
+  label: PA-54R-POE Firewall
+  parent: feature
+- tag: feature-pa-52r-5g-firewall
+  label: PA-52R-5G Firewall
+  parent: feature
+- tag: feature-pa-54r-poe-d-5g-firewall
+  label: PA-54R-POE-D-5G Firewall
+  parent: feature
+- tag: feature-pa-56r-poe-5g-firewall
+  label: PA-56R-POE-5G Firewall
+  parent: feature
+- tag: osversion
+  label: OS Version
+  kind: category
+- tag: osversion-4-0-preferred
+  label: 4.0 Preferred
+  parent: osversion
+- tag: osversion-7-3-eol
+  label: 7.3 (EoL)
+  parent: osversion
+- tag: osversion-9-1-eol
+  label: 9.1 (EoL)
+  parent: osversion
+- tag: osversion-4-0-eol
+  label: 4.0 (EoL)
+  parent: osversion
+- tag: osversion-3-2-preferred-innovation
+  label: 3.2 Preferred and Innovation
+  parent: osversion
+- tag: osversion-8-0-eol
+  label: 8.0 (EoL)
+  parent: osversion
+- tag: osversion-eol
+  label: End-of-Life (EoL)
+  parent: osversion
+- tag: osversion-6-0-eol
+  label: 6.0 (EoL)
+  parent: osversion
+- tag: osversion-ion-6-3
+  label: ION 6.3
+  parent: osversion
+- tag: osversion-5-0-preferred-innovation
+  label: 5.0 Preferred and Innovation
+  parent: osversion
+- tag: osversion-11-1-and-later
+  label: 11.1 & Later
+  parent: osversion
+- tag: osversion-3-0-preferred-innovation
+  label: 3.0 Preferred and Innovation
+  parent: osversion
+- tag: osversion-9-0-eol
+  label: 9.0 (EoL)
+  parent: osversion
+- tag: osversion-7-4-eol
+  label: 7.4 (EoL)
+  parent: osversion
+- tag: osversion-7-1-eol
+  label: 7.1 (EoL)
+  parent: osversion
+- tag: osversion-4-0-and-later
+  label: 4.0 & Later
+  parent: osversion
+- tag: osversion-6-2-eol
+  label: 6.2 (EoL)
+  parent: osversion
+- tag: osversion-5-2-preferred-innovation
+  label: 5.2 Preferred and Innovation
+  parent: osversion
+- tag: osversion-prisma-access-china
+  label: Prisma Access China
+  parent: osversion
+- tag: osversion-5-1-preferred-innovation
+  label: 5.1 Preferred and Innovation
+  parent: osversion
+- tag: osversion-7-0-eol
+  label: 7.0 (EoL)
+  parent: osversion
+- tag: osversion-5-0-1-preferred-innovation
+  label: 5.0.1 Preferred and Innovation
+  parent: osversion
+- tag: osversion-eos
+  label: End-of-Sale (EoS)
+  parent: osversion
+- tag: osversion-5-0-preferred
+  label: 5.0 Preferred
+  parent: osversion
+- tag: osversion-10-0-eol
+  label: 10.0 (EoL)
+  parent: osversion
+- tag: osversion-7-2-eol
+  label: 7.2 (EoL)
+  parent: osversion
+- tag: osversion-8-1-eol
+  label: 8.1 (EoL)
+  parent: osversion
+- tag: osversion-2-2-preferred
+  label: 2.2 Preferred
+  parent: osversion
+- tag: osversion-5-0-eol
+  label: 5.0 (EoL)
+  parent: osversion
+- tag: osversion-4-1-eol
+  label: 4.1 (EoL)
+  parent: osversion
+- tag: osversion-4-1-preferred
+  label: 4.1 Preferred
+  parent: osversion
+- tag: osversion-6-1-eol
+  label: 6.1 (EoL)
+  parent: osversion
+- tag: osversion-4-2-eol
+  label: 4.2 (EoL)
+  parent: osversion
+- tag: osversion-ion-6-4
+  label: ION 6.4
+  parent: osversion
+- tag: osversion-5-0-innovation
+  label: 5.0 Innovation
+  parent: osversion
+- tag: osversion-4-0-preferred-innovation
+  label: 4.0 Preferred and Innovation
+  parent: osversion
+- tag: osversion-4-2-preferred
+  label: 4.2 Preferred
+  parent: osversion
+- tag: osversion-10-1-and-later
+  label: 10.1 & Later
+  parent: osversion
+- tag: osversion-3-1-preferred-innovation
+  label: 3.1 Preferred and Innovation
+  parent: osversion
+- tag: osversion-7-6-eol
+  label: 7.6 (EoL)
+  parent: osversion
+- tag: osversion-1-0-1
+  label: 1.0.1
+  parent: osversion
+- tag: osversion-25-4
+  label: '25.4'
+  parent: osversion
+- tag: osversion-26-4
+  label: '26.4'
+  parent: osversion
+- tag: osversion-3-0-6
+  label: 3.0.6
+  parent: osversion
+- tag: osversion-26-1
+  label: '26.1'
+  parent: osversion
+- tag: osversion-26-1-1
+  label: 26.1.1
+  parent: osversion
+- tag: osversion-3-0-3
+  label: 3.0.3
+  parent: osversion
+- tag: osversion-26-2
+  label: '26.2'
+  parent: osversion
+- tag: osversion-5-0-3
+  label: 5.0.3
+  parent: osversion
+- tag: osversion-25-6-1
+  label: 25.6.1
+  parent: osversion
+- tag: osversion-25-3
+  label: '25.3'
+  parent: osversion
+- tag: osversion-4-0-2
+  label: 4.0.2
+  parent: osversion
+- tag: osversion-3-0-4
+  label: 3.0.4
+  parent: osversion
+- tag: osversion-25-3-0
+  label: 25.3.0
+  parent: osversion
+- tag: osversion-5-0-4
+  label: 5.0.4
+  parent: osversion
+- tag: osversion-3-0-1
+  label: 3.0.1
+  parent: osversion
+- tag: osversion-25-7-1
+  label: 25.7.1
+  parent: osversion
+- tag: osversion-25-3-1
+  label: 25.3.1
+  parent: osversion
+- tag: osversion-25-1
+  label: '25.1'
+  parent: osversion
+- tag: osversion-4-0-0
+  label: 4.0.0
+  parent: osversion
+- tag: osversion-3-0-2
+  label: 3.0.2
+  parent: osversion
+- tag: osversion-26-5
+  label: '26.5'
+  parent: osversion
+- tag: osversion-1-0-3
+  label: 1.0.3
+  parent: osversion
+- tag: osversion-4-0-1
+  label: 4.0.1
+  parent: osversion
+- tag: osversion-26-6
+  label: '26.6'
+  parent: osversion
+- tag: osversion-3-0-0
+  label: 3.0.0
+  parent: osversion
+- tag: osversion-25-7
+  label: '25.7'
+  parent: osversion
+- tag: osversion-26-3
+  label: '26.3'
+  parent: osversion
+- tag: osversion-6-0-1
+  label: 6.0.1
+  parent: osversion
+- tag: osversion-5-0-0
+  label: 5.0.0
+  parent: osversion
+- tag: osversion-5-3
+  label: '5.3'
+  parent: osversion
+- tag: osversion-10-1
+  label: '10.1'
+  parent: osversion
+- tag: osversion-1-1
+  label: '1.1'
+  parent: osversion
+- tag: osversion-5-0
+  label: '5.0'
+  parent: osversion
+- tag: osversion-6-0
+  label: '6.0'
+  parent: osversion
+- tag: osversion-3-2
+  label: '3.2'
+  parent: osversion
+- tag: osversion-9-0
+  label: '9.0'
+  parent: osversion
+- tag: osversion-5-1
+  label: '5.1'
+  parent: osversion
+- tag: osversion-6-5
+  label: '6.5'
+  parent: osversion
+- tag: osversion-3-3
+  label: '3.3'
+  parent: osversion
+- tag: osversion-9-1
+  label: '9.1'
+  parent: osversion
+- tag: osversion-2-1
+  label: '2.1'
+  parent: osversion
+- tag: osversion-5-6
+  label: '5.6'
+  parent: osversion
+- tag: osversion-8-1
+  label: '8.1'
+  parent: osversion
+- tag: osversion-3-0
+  label: '3.0'
+  parent: osversion
+- tag: osversion-11-1
+  label: '11.1'
+  parent: osversion
+- tag: osversion-2-2
+  label: '2.2'
+  parent: osversion
+- tag: osversion-3-1
+  label: '3.1'
+  parent: osversion
+- tag: osversion-11-2
+  label: '11.2'
+  parent: osversion
+- tag: osversion-6-4
+  label: '6.4'
+  parent: osversion
+- tag: osversion-10-2
+  label: '10.2'
+  parent: osversion
+- tag: osversion-1-2
+  label: '1.2'
+  parent: osversion
+- tag: osversion-2-0
+  label: '2.0'
+  parent: osversion
+- tag: osversion-6-1
+  label: '6.1'
+  parent: osversion
+- tag: osversion-1-3
+  label: '1.3'
+  parent: osversion
+- tag: osversion-11-0
+  label: '11.0'
+  parent: osversion
+- tag: osversion-5-2
+  label: '5.2'
+  parent: osversion
+- tag: osversion-6-2
+  label: '6.2'
+  parent: osversion
+- tag: osversion-3-4
+  label: '3.4'
+  parent: osversion
+- tag: osversion-1-0
+  label: '1.0'
+  parent: osversion
+- tag: osversion-ion-6-5
+  label: ION 6.5
+  parent: osversion
+- tag: osversion-10-1-eol
+  label: 10.1 (EoL)
+  parent: osversion
+- tag: osversion-5-1-eol
+  label: 5.1 (EoL)
+  parent: osversion
+- tag: osversion-6-2-preferred-innovation
+  label: 6.2 Preferred and Innovation
+  parent: osversion
+- tag: osversion-6-0-preferred-innovation
+  label: 6.0 Preferred and Innovation
+  parent: osversion
+- tag: osversion-11-0-eol
+  label: 11.0 (EoL)
+  parent: osversion
+- tag: osversion-2-0-and-later
+  label: 2.0 & Later
+  parent: osversion
+- tag: osversion-7-5-eol
+  label: 7.5 (EoL)
+  parent: osversion
+- tag: osversion-6-1-preferred-innovation
+  label: 6.1 Preferred and Innovation
+  parent: osversion
+- tag: osversion-ion-6-6
+  label: ION 6.6
+  parent: osversion
+- tag: osversion-12-1
+  label: '12.1'
+  parent: osversion
+- tag: osversion-12-1-12-1-8
+  label: 12.1.8
+  parent: osversion-12-1
+- tag: osversion-11-0-and-later
+  label: 11.0 & Later
+  parent: osversion
+- tag: osversion-6-3
+  label: '6.3'
+  parent: osversion
+- tag: osversion-2-0-eol
+  label: 2.0 (EoL)
+  parent: osversion
+- tag: osversion-6-0-3
+  label: 6.0.3
+  parent: osversion
+- tag: osversion-1-1-eol
+  label: 1.1 (EoL)
+  parent: osversion
+- tag: osversion-2-1-china
+  label: 2.1 China
+  parent: osversion
+- tag: osversion-2-12
+  label: '2.12'
+  parent: osversion
+- tag: osversion-1-0-eol
+  label: 1.0 (EoL)
+  parent: osversion
+- tag: osversion-2-8-1
+  label: 2.8.1
+  parent: osversion
+- tag: osversion-2-13
+  label: '2.13'
+  parent: osversion
+- tag: osversion-2-3
+  label: '2.3'
+  parent: osversion
+- tag: osversion-2-8
+  label: '2.8'
+  parent: osversion
+- tag: osversion-2-3-1
+  label: 2.3.1
+  parent: osversion
+- tag: osversion-26-2-2
+  label: 26.2.2
+  parent: osversion
+- tag: osversion-2-7
+  label: '2.7'
+  parent: osversion
+- tag: osversion-2-6
+  label: '2.6'
+  parent: osversion
+- tag: osversion-2-4
+  label: '2.4'
+  parent: osversion
+- tag: osversion-ion-6-8
+  label: ION 6.8
+  parent: osversion
+- tag: osversion-2-17
+  label: '2.17'
+  parent: osversion
+- tag: osversion-12-2
+  label: '12.2'
+  parent: osversion
+- tag: osversion-12-2-12-2-2
+  label: 12.2.2
+  parent: osversion-12-2
+- tag: osversion-26-4-1
+  label: 26.4.1
+  parent: osversion
+- tag: osversion-26-3-3
+  label: 26.3.3
+  parent: osversion
+- tag: osversion-7-0-preferred-innovation
+  label: Prisma Access 7.0 Preferred and Innovation
+  parent: osversion
+- tag: osversion-26-4-3
+  label: 26.4.3
+  parent: osversion
+- tag: osversion-7-0-0
+  label: 7.0.0
+  parent: osversion
+- tag: osversion-2-20
+  label: '2.20'
+  parent: osversion
+- tag: osversion-2-19
+  label: 2-19
+  parent: osversion
+- tag: osversion-4-0
+  label: 4-0
+  parent: osversion
+- tag: osversion-4-1
+  label: 4-1
+  parent: osversion
